@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+            font-weight: bolder;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url('./33333333333.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif
+        }
+        .form-container h2{
+            font-size: 26px;
+            text-align: center;
+            /* border: 2px solid red; */
+        }
+        .form-container {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        }
+        .form-items {
+        padding: 10px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        flex-direction: column;
+      }
+        form {
+        padding: 20px;
+        width: 450px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.7);
+      }
+        input {
+        padding: 10px;
+        margin: 5px;
+        width: 100%;
+        border-radius: 10px;
+        
+      }
+        label {
+        margin-bottom: 8px;
+        width: 100%;
+        display: block;
+        text-align: start;
+      }
+      
+      
+      #gender {
+        padding-right: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+      }
+
+      #gender div {
+        /* border: 2px solid red; */
+        padding: 20px;
+        margin-left: 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 90px;
+      }
+      .male,.female{
+        margin: 10px;
+      }
+      #button {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        /* flex-direction: row; */
+      }
+
+      button {
+        text-align: center;
+        padding: 10px;
+        width: 100%;
+        margin-bottom: 5px;
+        margin-left: 10px;
+        border-radius: 10px;
+      }
+      a{
+        text-decoration: none;
+      }
+    </style>
+</head>
+<body>
+    
+    <div class="form-container">
+        <form action="">
+            <h2>Login Page</h2>
+            <div class="form-items">
+                <label for="uname">User Name: </label>
+                <input type="text" id="uname" placeholder="User Name">
+            </div>
+            <div class="form-items">
+                <label for="pwd">Password: </label>
+                <input type="password" id="pwd" placeholder="Password">
+            </div>
+            <div class="form-items" id="gender">
+                <label for="gender"><span>Gender: </span></label>
+                <div class="male">
+                    <span>Male</span> <input type="radio" name="gender">
+                </div>
+                <div class="female">
+                    <span>Female</span> <input type="radio" name="gender">
+                </div>
+            </div>
+            <div class="buttons">
+            <button >Sign Up</button>
+            <button >Cancle</button>
+            </div>
+            <div class="form-items">
+                Don't have Account 
+          <a href="./signup.html"style="color: black"
+            >Create an Account?</a>
+        </div>
+        </form>
+    </div>
+</body>
+</html>
